@@ -1,0 +1,263 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background-color: #0047ab;
+  color: white;
+  padding: 15px 20px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+}
+
+
+.navbar {
+  background: #003580;
+  color: white;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 109px;
+}
+
+.nav-links{
+ list-style: none;
+ display: flex;
+ gap: 25px;
+}
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  opacity: 80%;
+}
+.menu-btn{
+  color: white;
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+  background-color: #003580;
+  border: none;
+}
+section {
+  padding: 20px;
+}
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #ccc;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+.card h2 {
+  margin-top: 0;
+}
+.btn {
+  background: #0047ab;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #003580;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+th {
+  background: #0047ab;
+  color: white;
+}
+
+nav a:hover{
+  opacity: 100%;
+}
+
+.filter-box{
+  display:flex;
+  gap:10px;
+  margin-bottom:15px;
+}
+
+.filter-box input{
+  width: 400px;
+  padding:8px;
+  display:flex;
+  flex-wrap: wrap;
+}
+
+.filter-box select{
+  padding:8px;
+}
+
+.table-wrapper{
+  width: 100%;
+  overflow-x: auto;
+}
+
+
+/* =========================================
+   📱 MOBILE RESPONSIVE MAGIC STARTS HERE
+========================================= */
+
+@media (max-width: 768px) {
+
+  /* Navbar */
+  .menu-btn {
+    display: block;
+  }
+  header{
+    position: sticky;
+    height: 35px;
+  }
+  .navbar{
+    position: sticky;
+    top: 65px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: -15px;
+    right: 0;
+    background: #003580;
+    flex-direction: column;
+    height: fit-content;
+    width: 180px;
+    padding: 15px;
+    display: flex;
+    box-shadow: 0 0 10px blueviolet;
+    border-bottom-left-radius: 10px;
+
+    transform: translateX(110%);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: all 0.7s ease;
+  }
+
+  .nav-links.show {
+    transform: translateX(0);
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .nav-links li {
+    margin: 0;
+  }
+
+
+  /* Section spacing */
+  section {
+    padding: 10px;
+  }
+
+  /* Cards */
+  .card {
+    padding: 12px;
+    margin-bottom: 12px;
+  }
+
+  /* Tables scrollable */
+  /* table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  } */
+
+  /* Font smaller */
+  h1 {
+    font-size: 20px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  /* Inputs */
+  input,
+  select,
+  button {
+    font-size: 13px;
+  }
+
+  .table-wrapper table{
+    min-width: 700px; 
+  }
+}
+
+
+/* =========================================
+   EXTRA SMALL DEVICES
+========================================= */
+
+@media (max-width: 580px) {
+
+  .loginSignupCard {
+    padding: 20px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+    font-size: 12px;
+  }
+  .nav-links{
+    width: 150px;
+  }
+
+}
+
+
+
+/* Static in plcdash */
+.stats-box{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+  gap:15px;
+  margin-top:15px;
+}
+
+.stats-box p{
+  background:#dfd5d5;
+  padding:15px;
+  border-radius:10px;
+  font-weight:bold;
+  text-align:center;
+}
+
+.stats-box p:hover{
+  background-color: #003580;
+  color: white;
+}
+
+
+#jobsContainer,
+#homeJobsContainer{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+}
+
+.job-card{
+  width:280px;
+}
+
+
+
+

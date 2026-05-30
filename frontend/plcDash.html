@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="logo.jpeg" type="image/jpeg">
+  <title>Placement Department Dashboard</title>
+  <link rel="stylesheet" href="dash.css">
+</head>
+<body>
+
+  <header>
+    <h1 id="head">Welcome, Placement Officer</h1>
+  </header>
+
+  <!-- nav button for mobile -->
+  <nav class="navbar">
+    <div class="menu-btn" id="plcMenuBtn">☰</div>
+    
+    <ul class="nav-links" id="plcNavLinks">
+      <li><a href="#" data-page="home" id="home">Home</a></li>
+      <li><a href="#" data-page="addjob" id="addJob">Add Job</a></li>
+      <li><a href="#" data-page="applications" id="applications">View Applications Jobs</a></li>
+      <li><a href="#" data-page="offers" id="offers">Upload Offers</a></li>
+      <li><a href="#" data-page="stats" id="stats">Statistics</a></li>
+      <li><a href="#" id="logout" >Logout</a></li>
+    </ul>
+  </nav>
+
+  <!-- CONTENT -->
+  <section>
+   
+    <!-- Home section -->
+    <div id="homeSection">
+      <div class="card">
+        <h2>Add New Job</h2>
+        <form id="homeJobForm">
+          <p>Company Name: <input type="text" name="company" id="homeCompany" required></p>
+          <p>Job Role: <input type="text" name="role" id="homeRole" required></p>
+          <p>Eligibility: <input type="text" name="eligibility" id="homeEligibility" required></p>
+          <p>Deadline: <input type="date" name="deadline" id="homeDeadline" required></p>
+          <p>Package: <input type="text" id="homePackage" required></p>
+          <button class="btn" type="submit">Add Job</button>
+        </form>
+      </div>
+      <br>
+      <div class="card">
+        <h2>Upload Offer Letters</h2>
+        <form id="homeOfferForm">
+          <p>Enrollment No: <input type="text" id="homeOfferEnroll" required></p>
+          <p>Upload File: <input type="file" id="homeOfferFile" required></p>
+          <button class="btn" type="submit">Upload</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Add Job Section -->
+    <div class="card" id="addJobSection">
+      <h2>Add New Job</h2>
+      <form id="jobForm">
+        <p>Company Name: <input type="text" name="company" id="jobCompany" required></p>
+        <p>Job Role: <input type="text" name="role" id="jobRole" required></p>
+        <p>Eligibility: <input type="text" name="eligibility" id="jobEligibility" required></p>
+        <p>Deadline: <input type="date" name="deadline" id="jobDeadline" required></p>
+        <p>Package: <input type="text" id="jobPackage" required></p>
+        <button class="btn" type="submit">Add Job</button>
+      </form>
+    </div>
+
+    <!-- View Applications -->
+    <div class="card" id="applicationsSection">
+      <h2>Student Applications</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Enrollment</th>
+            <th>Company</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="applicationsTableBody"></tbody>
+      </table>
+    </div>
+
+    <!-- Upload Offer Letters -->
+    <div class="card" id="uploadOfferSection">
+      <h2>Upload Offer Letters</h2>
+      <form id="offerForm">
+        <p>Enrollment No: <input type="text" id="offerEnroll" required></p>
+        <p>Upload File: <input type="file" id="offerFile" required></p>
+        <button class="btn" type="submit">Upload</button>
+      </form>
+    </div>
+
+    <!-- Statics(placeholder) -->
+    <div class="card" id="statsSection" style="display:none">
+      <h2 class="st">Statistics</h2>
+      <div class="stats-box">
+        <p>Total Jobs: <span id="totalJobs">0</span></p>
+        <p>Total Applications: <span id="totalApps">0</span></p>
+        <p>Pending: <span id="pendingCount">0</span></p>
+        <p>Shortlisted: <span id="shortCount">0</span></p>
+        <p>Rejected: <span id="rejectCount">0</span></p>
+      </div>
+    </div>
+
+  </section>
+
+  <script defer src="plcDash.js"></script>
+</body>
+</html>
+
+
+

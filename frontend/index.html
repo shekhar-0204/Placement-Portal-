@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>T&P Cell</title>
+    <link rel="icon" href="logo.jpeg" type="image/jpeg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <div class="loginSignupCard">
+
+            <!-- Logo & Title -->
+            <h2 id="formTitle">Training & Placement Cell</h2>
+            <img src="logo.jpeg" alt="Institute Logo" class="logo">
+
+            <!-- Login Form -->
+            <form id="loginForm">
+
+                <div class="radio-group">
+                    <input type="radio" value="student" id="studentLogin" name="loginRole" checked>
+                    <label for="studentLogin">Student</label>
+                    <input type="radio" value="placement" id="placementLogin" name="loginRole">
+                    <label for="placementLogin">Placement</label>
+                    <input type="radio" value="management" id="managementLogin" name="loginRole">
+                    <label for="managementLogin">Management</label>
+                </div>
+
+                <label for="loginId" class="label-style">Username</label>
+                <input type="text" id="loginId" placeholder="Enrollment number" required>
+                <label for="loginPassword" class="label-style">Password</label>
+                <input type="password" id="loginPassword" placeholder="Password" required>
+                
+                <div class="toggleBtn">
+                    <a href="#" id="showSignupForm" class="link-style">SignUp (New User)</a>
+                    <a href="#" id="forgotPassword" class="link-style" >Forgot Password</a>
+                </div>
+
+                <br>
+                <button type="submit">Login »</button>
+
+            </form>
+
+
+            <!-- Signup Form -->
+            <form id="signupForm" style="display: none;">
+
+                <div class="radio-group">
+                    <input type="radio" value="student"  id="studentSignup" name="signupRole" checked>
+                    <label for="studentSignup">Student</label>
+                    <input type="radio" value="placement"  id="placementSignup" name="signupRole">
+                    <label for="placementSignup">Placement</label>
+                    <input type="radio" value="management"  id="managementSignup" name="signupRole">
+                    <label for="managementSignup">Management</label>
+                </div>
+                
+                <!-- student details -->
+                <div class="student-details">
+                    <input type="text" id="studentName"  placeholder="Enter name" class="student-required">
+                    <input type="text" id="enrollmentNumber" placeholder="Enrollment Number" class="student-required">
+
+                    <select id="collegeName" >
+                        <option value="">Select your college</option>
+
+                        <option value="Bhabha Engineering Research Institute (BERI)">Bhabha Engineering Research Institute (BERI)</option>
+                        <option value="RKDF College Of Engineering">RKDF College Of Engineering</option>
+                        <option value="RKDF College Of Technology">RKDF College Of Technology</option>
+                        <option value="Bhabha Pharmacy Research Institute (BPRI)">Bhabha Pharmacy Research Institute (BPRI)</option>
+                        <option value="Bhabha Polytechnic Pharmacy">Bhabha Polytechnic Pharmacy</option>
+                        <option value="RKDF School Of Pharmaceutical Science">RKDF School Of Pharmaceutical Science</option>
+                        <option value="College Of Pharmacy, Bhabha University, Bhopal">College Of Pharmacy, Bhabha University, Bhopal</option>
+                        <option value="RKDF Institute Of Pharmacy Science">RKDF Institute Of Pharmacy Science</option>
+                        <option value="Bhabha College Of Dental Sciences">Bhabha College Of Dental Sciences</option>
+                        <option value="Bhabha Management Research Institute">Bhabha Management Research Institute</option>
+                        <option value="RKDF College Of Engineering">RKDF College Of Engineering</option>
+                        <option value="Bhabha Institute Of Management">Bhabha Institute Of Management</option>
+                        <option value="Bhabha Engineering Research Institute (MCA)">Bhabha Engineering Research Institute (MCA)</option>
+                        <option value="Faculty Of Education">Faculty Of Education</option>
+                        <option value="RKDF Institute Of Hotel Management & CAT. Technology">RKDF Institute Of Hotel Management & CAT. Technology</option>
+                        <option value="Faculty Of Agriculture">Faculty Of Agriculture</option>
+                        <option value="Faculty Of Law">Faculty Of Law</option>
+                        <option value="Faculty Of Commerce">Faculty Of Commerce</option>
+                        <option value="Faculty Of Science">Faculty Of Science</option>
+                        <option value="Faculty Of Arts">Faculty Of Arts</option>
+                        <option value="Faculty Of Nursing">Faculty Of Nursing</option>
+                        <option value="Faculty Of Library And Information Science">Faculty Of Library And Information Science</option>
+                        <option value="Faculty Of Paramedical Science">Faculty Of Paramedical Science</option>
+                    </select>
+
+                    
+                    <select id="courseName" class="student-required">
+                        <option value="">Select Course</option>
+                        <option value="btech">B.Tech</option>
+                        <option value="bca">BCA</option>
+                        <option value="bsc">B.Sc</option>
+                        <option value="bcom">B.Com</option>
+                        <option value="ba">BA</option>
+                        <option value="bpharm">B.Pharm</option>
+                        <option value="bds">BDS (Dental)</option>
+                        <option value="mbbs">MBBS</option>
+                        <option value="nursing">Nursing</option>
+                    </select>
+
+                    <br>
+                    
+                    <div id="branchDiv" style="display:none;">
+                        <select id="branchName">
+                            <option value="">Select Branch</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- placement details -->
+                <div class="placement-details" style="display: none;">
+                    <input type="text" id="placementStaffName" class="placement-required" placeholder="Enter name" >
+                    <input type="email" id="placementStaffemail" class="placement-required" placeholder="Enter email id " >
+                    <input type="tel" id="placementStaffmob" class="placement-required" placeholder="Enter Mobile Number" maxlength="10" >
+                    <input type="text" id="placementStaffId" class="placement-required" placeholder="Enter Your id " >
+                </div>
+
+                <!-- management details -->
+                <div class="Mangement-details" style="display: none;">
+                    <input type="text" id="managementStaffName" class="management-required" placeholder="Enter management name" >
+                    <input type="email" id="managementStaffemail" class="management-required" placeholder="Enter email id " >
+                    <input type="tel" id="managementStaffmob" class="management-required" placeholder="Enter Mobile Number" maxlength="10" >
+                    <input type="text" id="managementStaffId" class="management-required" placeholder="Enter Your id " >
+                </div>
+
+
+
+
+                <input type="password" id="signupPassword" placeholder="Create Password" required>
+                <a href="#" id="showLoginForm" class="link-style">Back to Login</a>
+                <br>
+                <button type="submit">Register</button>
+            </form>
+
+            <!-- forget form -->
+            <form id="forgetForm" style="display: none;">
+                <div id="forgotPopup" style=" border:1px solid #ccc; padding:10px;">
+  
+                    <h3>Recover Password</h3>
+
+                    <label>Enter Enrollment / Email / Staff ID:</label><br>
+                    <input type="text" id="recoverInput"><br><br>
+
+                    <button id="recoverBtn">Recover</button>
+                    <button id="closeRecover">Close</button>
+
+                    <div id="recoverResult"></div>
+
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>Educational Institute By <strong>Demo Project</strong></p>
+    </footer>
+
+    <script defer type="module" src="script.js"></script>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Management Dashboard</title>
+  <link rel="stylesheet" href="dash.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1 id="head">Welcome, Admin</h1>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <button class="menu-btn" id="mngMenuBtn">☰</button>
+    <ul class="nav-links" id="mngNavLinks">
+      <li><a href="#" data-page="home" id="home">Home</a></li>
+      <li><a href="#" data-page="manage" id="manage">Manage Users</a></li>
+      <li><a href="#" data-page="stats" id="stats">Placement Statistics</a></li>
+      <li><a href="#" data-page="control" id="control">Access Control</a></li>
+      <li><a href="#" id="logout">Logout</a></li>
+    </ul>
+  </nav>
+  
+  <!-- CONTENT -->
+  <section>
+
+    <!-- HOME -->
+    <div class="card" id="homeSection">
+      <h3>Dashboard Overview</h3>
+      <div class="stats-box">
+        <p>Total Students: <span id="homeTotalStudents">0</span></p>
+        <p>Placed Students: <span id="homePlaced">0</span></p>
+        <p>Unplaced Students: <span id="homeUnplaced">0</span></p>
+        <p>Total Companies: <span id="homeCompanies">0</span></p>
+        <p>Live Jobs: <span id="homeLiveJobs">0</span></p>
+        <p>Total Applications: <span id="homeTotalApps">0</span></p>
+        <p>Pending: <span id="homePending">0</span></p>
+        <p>Shortlisted: <span id="homeShort">0</span></p>
+        <p>Rejected: <span id="homeReject">0</span></p>
+      </div>
+
+      <button class="btn" id="homeChartBtn">View Chart</button>
+      <canvas id="statsChart" style="max-width:400px; margin:auto; display:none;"></canvas>
+    </div>
+
+    <!-- MANAGE USERS -->
+    <div class="card" id="manageUsersSection">
+      <h3>Manage Users</h3>
+      <div class="filter-box">
+
+        <input type="text" id="searchInput" placeholder="Name or Enrollment">
+
+        <select id="courseFilter">
+          <option value="">Select Course</option>
+          <option value="btech">B.Tech</option>
+          <option value="bca">BCA</option>
+          <option value="bsc">B.Sc</option>
+          <option value="bcom">B.Com</option>
+          <option value="ba">BA</option>
+          <option value="bpharm">B.Pharm</option>
+          <option value="bed">B.Ed</option>
+          <option value="ballb">BA LLB</option>
+          <option value="agriculture">Agriculture</option>
+          <option value="bhm">BHM</option>
+          <option value="bds">BDS</option>
+          <option value="nursing">Nursing</option>
+        </select>
+
+        <select id="branchFilter" style="display:none">
+          <option value="">Select Branch</option>
+        </select>
+
+        <button class="btn" id="filterBtn">Search</button>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Enrollment</th>
+              <th>Course</th>
+              <th>Branch</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="usersTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- STATISTICS -->
+    <div class="card" id="statsSection" >
+      <h3>Placement Statistics</h3>
+      <div class="stats-box">
+        <p>Total Students: <span id="totalStudents">0</span></p>
+        <p>Placed Students: <span id="placedStudents">0</span></p>
+        <p>Unplaced Students: <span id="unplacedStudents">0</span></p>
+        <p>Total Companies: <span id="totalCompanies">0</span></p>
+        <p>Live Jobs: <span id="liveJobs">0</span></p>
+        <p>Total Applications: <span id="totalApps">0</span></p>
+        <p>Pending: <span id="pendingCount">0</span></p>
+        <p>Shortlisted: <span id="shortCount">0</span></p>
+        <p>Rejected: <span id="rejectCount">0</span></p>
+      </div>
+      <button class="btn" id="statsChartBtn">View Chart</button>
+      <canvas id="statsChart2" style="max-width:400px; margin:auto; display:none;"></canvas>
+    </div>
+
+    <!-- ACCESS CONTROL -->
+    <div class="card" id="accessSection">
+      <h3>Department Access Control</h3>
+      <p>Give CSE Department access to student data:</p>
+      <button class="btn" onclick="grantAccess('CSE')">
+        Grant Access
+      </button>
+      <button class="btn" onclick="revokeAccess('CSE')">
+        Revoke Access
+      </button>
+    </div>
+
+  </section>
+
+  <!-- SCRIPT -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script defer src="mangDash.js"></script>
+</body>
+</html>

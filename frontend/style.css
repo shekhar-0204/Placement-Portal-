@@ -1,0 +1,195 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #cfd9df, #e2ebf0);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.main-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.loginSignupCard {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 8px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.logo {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+#loginForm{
+    text-align: left;
+}
+
+.label-style {
+    display: block;
+    margin-bottom: 8px;
+    color: #555;
+    font-weight: 550;
+    font-size: 13px;
+}
+
+  
+
+.radio-group {
+    margin-bottom: 15px;
+    text-align: left;
+    font-size:95%;
+}
+
+input[type="text"], input[type="password"], input[type="email"], input[type="tel"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: all 0.3s;
+    font-family: inherit;
+}
+
+select{
+    /* opacity: 60%; */
+    width: 100%;
+    padding: 12px 15px;
+    margin: 8px 0;
+    box-sizing: border-box;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.signup, .back-link {
+    display: block;
+    margin: 10px 0;
+    color: #007BFF;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.signup:hover, .back-link:hover {
+    text-decoration: underline;
+}
+
+button {
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    padding: 10px 0;
+    width: 100%;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #574dcf;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    color: #333;
+}
+
+.toggleBtn {
+    display: flex;
+    justify-content: space-between;
+}
+.link-style:hover {
+    text-decoration: underline;
+}
+
+.link-style{
+    margin: 10px 5px 0 5px;                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        
+    color: #007BFF;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+/* 
+.college-select {
+    position: relative;
+    width: 100%;
+    font-family: Arial;
+} */
+
+/* Input styled like normal select */
+/* .search-box {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    cursor: pointer;
+    background: white;
+    font-size: 13px;
+    appearance: none;
+    outline: none;
+} */
+
+/* Arrow like dropdown select */
+/* .college-select::after {
+    content: "▼";
+    font-size: 12px;
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: #666;
+} */
+
+/* .college-list {
+    position: absolute;
+    width: 100%;
+    max-height: 160px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    background: #fff;
+    display: none;
+    margin-top: -9px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    z-index: 999;
+}
+
+.college {
+    padding: 6px 0px 5px 10px;
+    cursor: pointer;
+    font-size: 13px;
+    text-align: left;
+    font-weight: 540;
+}
+
+.college:hover {
+    background: #3c67cb;
+} */
+
+
+

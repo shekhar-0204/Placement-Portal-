@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="dash.css">
+</head>
+<body>
+
+  <header>
+    <h1 id="head">Welcome, Student</h1>
+  </header>
+
+  <nav class="navbar">
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#" data-page="home" id="home">Home</a></li>
+      <li><a href="#" data-page="profile" id="profile">Profile</a></li>
+      <li><a href="#" data-page="jobs" id="job">Jobs</a></li>
+      <li><a href="#" data-page="applications" id="application">My Applications</a></li>
+      <li><a href="#" data-page="offers" id="offer">Offer Letter</a></li>
+      <li><a href="#" data-page="policy" id="policy">Policy</a></li>
+      <li><a href="#" id="logout">Logout</a></li>
+    </ul>
+  </nav>
+
+  <section>
+    
+    <!-- Home section -->
+    <div id="homeSection">
+     <!-- SAME PROFILE DETAILS AS PROFILE SECTION -->
+      <div class="card">
+        <h2>My Profile</h2>
+        <p id="hName"><strong>Name:</strong></p>
+        <p id="hEnroll"><strong>Enrollment No:</strong></p>
+        <p id="hClass"><strong>Class:</strong></p>
+        <p id="hBranch"><strong>Branch:</strong></p>
+        <p>
+          <strong>Resume:</strong>
+          <input type="file" id="homeResume" accept=".pdf,.jpg,.png" />
+          <span id="resumeDisplay"></span>
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Available Jobs</h2>
+        <div id="homeJobsContainer"></div>
+      </div>
+    </div>
+
+    <!-- Profile section -->
+    <div class="card" id="profileSection">
+      <h2>My Profile</h2>
+      <p id="name"><strong>Name:</strong></p>
+      <p id="enroll"><strong>Enrollment No:</strong></p>
+      <p id="class"><strong>Class:</strong></p>
+      <p id="branch"><strong>Branch:</strong></p>
+      <p><strong>Resume:</strong> 
+        <input type="file" id="fileUpload" name="fileUpload" accept=".pdf, .jpg, .png,">
+        <span id="profileResumeDisplay"></span>
+      </p>
+    </div>
+
+    <!-- job section -->
+    <div id="jobsSection">
+      <h2>Available Jobs</h2>
+      <div id="jobsContainer"></div>
+    </div>
+
+    <!--  -->
+    <div class="card" id="applicationsSection">
+      <h2>My Applications</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Role</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="applicationsTableBody">
+        </tbody>
+      </table>
+    </div>
+
+    <!--  -->
+    <div class="card" id="offerSection">
+      <h2>My Offer Letters</h2>
+      <div id="offerContainer"></div>
+    </div>
+
+    <!-- -->
+    <div class="card" id="policySection">
+      <h2>Job Policy</h2>
+      <p>
+        The Placement Cell of Bhabha University, Bhopal plays a crucial role in locating job opportunities for Under Graduates and Post Graduates passing out from the college by keeping in touch with reputed firms and industrial establishments. The Placement Cell operates round the year to facilitate contacts between companies and graduates. The number of students placed through the campus interviews is continuously rising. On invitation, many reputed industries visit the institute to conduct interviews.
+        We have been successful in maintaining our high placement statistics over the years and the fact that our students bear the recession blues with record breaking placements itself is a testimony to our quality. Our ingenious alumnae have set new standards in the corporate world through their estimable contributions and University is confident that it  will continue that legacy in the years to come.
+        The Placement Cell organizes career guidance programmes for all the students starting from first year. The cell arranges training programmes like Mock Interviews, Group Discussions, Communication Skills Workshop etc and it also organizes Public Sector Exam Training for students who are interested to join Government Sectors. It also invites HR Managers from different industries to conduct training programmes for final year students.
+        Objectives of Training and Placement Cell
+        <br><br>
+        Developing the students to meet the Industries recruitment process
+        To motivate students to develop Technical knowledge and soft skills in terms of career planning, goal setting
+        To motivate students aspire for higher studies and guiding them to take competitive exams such as CAT, GATE, TOEFL, GRE, IES,UPSC,TNPSC etc
+        Aiming to Place the maximum number of students through campus & off-campus interviews conducted by the top companies
+        <br><br>
+        Career Development Programs organized by Training and Placement Cell
+        <br><br>
+        Personality Development Program
+        <br>
+        Communication Skills Program
+        <br>
+        Group Discussion Practice
+        <br>
+        Entrepreneurship Development Program
+        <br>
+        Mock Interview Sessions
+        <br><br>
+        In plant Training
+        Conducting Industry to Institute Convergence expert interaction sessions
+        Public Sector Competitive Exams Training
+        Industry Internship Programs
+      </p>
+    </div>
+    <!-- <div class="card" id="content"> -->
+
+    </div>
+  </section>
+
+  <script defer src="stdDash.js"></script>
+</body>
+</html>
